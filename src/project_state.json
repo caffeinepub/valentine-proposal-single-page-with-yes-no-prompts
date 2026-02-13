@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Build a simple Valentine proposal web page for Mehr Lungani with Yes/No interactions and conditional prompts.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Valentine-themed heart/romantic illustration background (valentine-bg.dim_1200x800.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-valentine-proposal-web-ui-that-displays-the-main-question-text-exactly-dear-maatu-will-you-be-my-valentine-and-shows-two-buttons-at-the-bottom-labeled-exactly-yes-and-no",
+      "title": "Create a single-page Valentine proposal web UI that displays the main question text exactly: \"Dear Maatu, will you be my valentine\" and shows two buttons at the bottom labeled exactly \"Yes\" and \"No\".",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-yes-interaction-when-the-user-presses-the-yes-button-show-a-prompt-message-that-reads-exactly-you-have-made-nipun-the-happiest-bug-singular-in-the-whole-world",
+      "title": "Implement the \"Yes\" interaction: when the user presses the \"Yes\" button, show a prompt/message that reads exactly: \"You have made Nipun the happiest Bug (singular) in the whole world\".",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-the-no-interaction-when-the-user-presses-the-no-button-show-a-warning-prompt-message-that-reads-exactly-try-again-and-then-return-the-user-to-the-main-question-view-the-same-view-as-initial-load",
+      "title": "Implement the \"No\" interaction: when the user presses the \"No\" button, show a warning prompt/message that reads exactly: \"Try Again 😠\" and then return the user to the main question view (the same view as initial load).",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-coherent-valentine-themed-visual-design-across-the-page-typography-colors-spacing-button-styles-and-layout-using-a-distinct-style-e-g-warm-reds-pinks-soft-gradients-playful-romance-aesthetic-while-keeping-the-ui-simple-and-readable",
+      "title": "Apply a coherent Valentine-themed visual design across the page (typography, colors, spacing, button styles, and layout) using a distinct style (e.g., warm reds/pinks, soft gradients, playful romance aesthetic) while keeping the UI simple and readable.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-the-generated-static-image-asset-s-to-the-frontend-and-render-them-in-the-page-served-from-frontend-public-assets-generated-as-part-of-the-valentine-themed-design",
+      "title": "Add the generated static image asset(s) to the frontend and render them in the page (served from frontend/public/assets/generated) as part of the Valentine-themed design.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a Valentine proposal web page reading \"Dear Maatu, will you be my valentine\" with Yes/No buttons; Yes shows a happy prompt for Nipun, No shows a warning and returns to the main question.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Valentine proposal single-page with Yes/No prompts",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,16 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no logic.",
+  "feature_evidence.json": "Feature evidence report listing features, linked files, components, and test IDs for the Valentine UI.",
+  "frontend-file-summaries.txt": "Text file containing short summaries for key frontend source files.",
+  "frontend/index.css": "Tailwind base and theme variables defining rose‑themed color tokens for light and dark modes.",
+  "frontend/index.html": "HTML entry page with a root div and script loading the React app.",
+  "frontend/src/App.tsx": "Root component rendering the ValentineProposalPage.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an authenticated or anonymous backend actor instance.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context and hooks for Internet Identity authentication and identity lifecycle management.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder export for backend queries.",
+  "frontend/src/index.css": "Tailwind-driven global Valentine-themed color variables and base styles.",
+  "frontend/src/main.tsx": "Application entry that mounts React, wraps providers, and loads global styles.",
+  "frontend/src/pages/ValentineProposalPage.tsx": "Valentine proposal UI with themed design, background assets, animated hearts, and Yes/No dialogs.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration enabling dark mode, custom fonts, OKLCH color variables, container settings, animations, and plugin integrations. Extends theme with Valentine‑friendly color slots, radii, shadows, and accordion animations.",
+  "project_state.json": "Project state file defining the Valentine proposal page requirements, existing features, image needs, and pending feature requests. Serves as structured metadata for build planning."
+}

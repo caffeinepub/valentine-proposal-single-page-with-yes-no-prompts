@@ -1,0 +1,98 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Valentine proposal single-page with Yes/No prompts",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Render a single-page Valentine proposal view with the exact question text and two bottom-aligned buttons labeled exactly \"Yes\" and \"No\".",
+      "acceptanceCriteria": [
+        "On initial load, the page shows the exact question text: \"Dear Maatu, will you be my valentine\".",
+        "Two buttons labeled exactly \"Yes\" and \"No\" are visible at the bottom of the page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app root component that renders the single Valentine proposal page (no multi-page routing)."
+        },
+        {
+          "path": "frontend/src/pages/ValentineProposalPage.tsx",
+          "operation": "create",
+          "description": "Create the single-page UI that displays the exact question text and two bottom-aligned actions labeled exactly \"Yes\" and \"No\". Use shadcn/ui (shadcn-ui component library) components for base UI consistency (e.g., Button/Card capabilities). Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement the \"Yes\" button interaction to show the exact success prompt/message text.",
+      "acceptanceCriteria": [
+        "Clicking the \"Yes\" button displays the exact message: \"You have made Nipun the happiest Bug (singular) in the whole world\".",
+        "The message is shown without altering capitalization, punctuation, or wording."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ValentineProposalPage.tsx",
+          "operation": "modify",
+          "description": "Wire the \"Yes\" button click to display a prompt/message with the exact text: \"You have made Nipun the happiest Bug (singular) in the whole world\" (ensure the text matches exactly)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Implement the \"No\" button interaction to show the exact warning prompt/message and return to the main question view after dismissal.",
+      "acceptanceCriteria": [
+        "Clicking the \"No\" button displays a warning prompt/message with the exact text: \"Try Again 😠\".",
+        "After acknowledging/dismissing the warning, the UI returns to the main question view showing \"Dear Maatu, will you be my valentine\" with the \"Yes\" and \"No\" buttons."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ValentineProposalPage.tsx",
+          "operation": "modify",
+          "description": "Wire the \"No\" button click to display a warning prompt/message with the exact text: \"Try Again 😠\"; ensure that after dismissing the message the user is on the same main question view (no navigation to other pages)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Apply a coherent Valentine-themed visual design (colors, typography, layout, spacing, responsive behavior) while keeping the UI simple and readable.",
+      "acceptanceCriteria": [
+        "The page has a consistent Valentine-themed palette and typography (avoid default unstyled HTML appearance).",
+        "Buttons are clearly styled as primary actions and aligned at the bottom area of the main card/section.",
+        "Layout remains responsive and usable on both mobile and desktop widths."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add Tailwind directives and minimal global styling hooks to support a Valentine theme (e.g., background/typography defaults) without introducing new global stylesheet paths."
+        },
+        {
+          "path": "frontend/src/pages/ValentineProposalPage.tsx",
+          "operation": "modify",
+          "description": "Implement the Valentine-themed layout and styling using Tailwind (warm reds/pinks, soft gradient, readable type, responsive centered card/section, and bottom-aligned button row). Use shadcn/ui (shadcn-ui component library) Button/Card capabilities for consistent styling. Verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add the generated Valentine-themed static image asset and render it in the UI from frontend/public/assets/generated (no backend fetching).",
+      "acceptanceCriteria": [
+        "The generated image file(s) exist under frontend/public/assets/generated.",
+        "The UI renders the image(s) on the main page without fetching them from the backend."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/valentine-bg.dim_1200x800.png",
+          "operation": "create",
+          "description": "Add the generated static asset file at exactly this path so it is served as a public frontend asset."
+        },
+        {
+          "path": "frontend/src/pages/ValentineProposalPage.tsx",
+          "operation": "modify",
+          "description": "Render the generated image asset from frontend/public/assets/generated/valentine-bg.dim_1200x800.png as part of the page design (e.g., background/hero illustration) without any backend fetching."
+        }
+      ]
+    }
+  ]
+}

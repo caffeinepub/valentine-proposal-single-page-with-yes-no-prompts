@@ -1,0 +1,7 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders the ValentineProposalPage as the root view.",
+  "frontend/src/pages/ValentineProposalPage.tsx": "Single-page Valentine's Day proposal component with romantic design, displaying the question \"Dear Maatu, will you be my valentine\" with Yes/No buttons and corresponding AlertDialog prompts for each interaction.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for a romantic Valentine's theme using warm rose and pink tones for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color palette and design tokens matching the Valentine's theme.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as no backend queries are required for this static proposal page."
+}

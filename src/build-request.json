@@ -1,0 +1,112 @@
+{
+  "kind": "build_request",
+  "title": "Valentine proposal single-page with Yes/No prompts",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page Valentine proposal web UI that displays the main question text exactly: \"Dear Maatu, will you be my valentine\" and shows two buttons at the bottom labeled exactly \"Yes\" and \"No\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create a web page which is a valentine proposal for Mehr Lungani which reads, \"Dear Maatu, will you be my valentine\". It has two options at the bottom, \"Yes\" and \"No\"."
+        ]
+      },
+      "acceptanceCriteria": [
+        "On initial load, the page shows the exact question text: \"Dear Maatu, will you be my valentine\".",
+        "Two buttons labeled exactly \"Yes\" and \"No\" are visible at the bottom of the page."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement the \"Yes\" interaction: when the user presses the \"Yes\" button, show a prompt/message that reads exactly: \"You have made Nipun the happiest Bug (singular) in the whole world\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When you press \"Yes\", show the prompt, \"You have made Nipun the happiest Bug (singular) in the whole world\"."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the \"Yes\" button displays the exact message: \"You have made Nipun the happiest Bug (singular) in the whole world\".",
+        "The message is shown without altering capitalization, punctuation, or wording."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement the \"No\" interaction: when the user presses the \"No\" button, show a warning prompt/message that reads exactly: \"Try Again 😠\" and then return the user to the main question view (the same view as initial load).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "When you press \"No\", it displays a warning prompt that reads\" Try Again , angry face emoji\" and leads back to the main page with the question again"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking the \"No\" button displays a warning prompt/message with the exact text: \"Try Again 😠\".",
+        "After acknowledging/dismissing the warning, the UI returns to the main question view showing \"Dear Maatu, will you be my valentine\" with the \"Yes\" and \"No\" buttons."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Apply a coherent Valentine-themed visual design across the page (typography, colors, spacing, button styles, and layout) using a distinct style (e.g., warm reds/pinks, soft gradients, playful romance aesthetic) while keeping the UI simple and readable.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The page has a consistent Valentine-themed palette and typography (avoid default unstyled HTML appearance).",
+        "Buttons are clearly styled as primary actions and aligned at the bottom area of the main card/section.",
+        "Layout remains responsive and usable on both mobile and desktop widths."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add the generated static image asset(s) to the frontend and render them in the page (served from frontend/public/assets/generated) as part of the Valentine-themed design.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The generated image file(s) exist under frontend/public/assets/generated.",
+        "The UI renders the image(s) on the main page without fetching them from the backend."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend must use the existing React + TypeScript + Tailwind + shadcn/ui + React Query stack.",
+    "Do not edit any files under frontend/src/components/ui or any other immutable paths defined by the system."
+  ],
+  "nonGoals": [
+    "No backend/canister state, storage, or APIs are required for this single-page interaction.",
+    "No authentication (Internet Identity) is required.",
+    "No multi-page routing beyond returning to the main question view in the UI."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Valentine-themed heart/romantic illustration background (valentine-bg.dim_1200x800.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

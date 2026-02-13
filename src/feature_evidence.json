@@ -1,0 +1,97 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-single-page-valentine-proposal-web-ui-that-displays-the-main-question-text-exactly-dear-maatu-will-you-be-my-valentine-and-shows-two-buttons-at-the-bottom-labeled-exactly-yes-and-no",
+      "featureTitle": "Create a single-page Valentine proposal web UI that displays the main question text exactly: \"Dear Maatu, will you be my valentine\" and shows two buttons at the bottom labeled exactly \"Yes\" and \"No\".",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/ValentineProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-yes-interaction-when-the-user-presses-the-yes-button-show-a-prompt-message-that-reads-exactly-you-have-made-nipun-the-happiest-bug-singular-in-the-whole-world",
+      "featureTitle": "Implement the \"Yes\" interaction: when the user presses the \"Yes\" button, show a prompt/message that reads exactly: \"You have made Nipun the happiest Bug (singular) in the whole world\".",
+      "files": [
+        "frontend/src/pages/ValentineProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-no-interaction-when-the-user-presses-the-no-button-show-a-warning-prompt-message-that-reads-exactly-try-again-and-then-return-the-user-to-the-main-question-view-the-same-view-as-initial-load",
+      "featureTitle": "Implement the \"No\" interaction: when the user presses the \"No\" button, show a warning prompt/message that reads exactly: \"Try Again 😠\" and then return the user to the main question view (the same view as initial load).",
+      "files": [
+        "frontend/src/pages/ValentineProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-coherent-valentine-themed-visual-design-across-the-page-typography-colors-spacing-button-styles-and-layout-using-a-distinct-style-e-g-warm-reds-pinks-soft-gradients-playful-romance-aesthetic-while-keeping-the-ui-simple-and-readable",
+      "featureTitle": "Apply a coherent Valentine-themed visual design across the page (typography, colors, spacing, button styles, and layout) using a distinct style (e.g., warm reds/pinks, soft gradients, playful romance aesthetic) while keeping the UI simple and readable.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/ValentineProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-the-generated-static-image-asset-s-to-the-frontend-and-render-them-in-the-page-served-from-frontend-public-assets-generated-as-part-of-the-valentine-themed-design",
+      "featureTitle": "Add the generated static image asset(s) to the frontend and render them in the page (served from frontend/public/assets/generated) as part of the Valentine-themed design.",
+      "files": [
+        "frontend/src/pages/ValentineProposalPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

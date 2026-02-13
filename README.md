@@ -1,2 +1,3 @@
-# valentine-proposal-single-page-with-yes-no-prompts
-Exported from Caffeine project: Valentine proposal single-page with Yes/No prompts
+## Valentine proposal single-page with Yes/No prompts
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
